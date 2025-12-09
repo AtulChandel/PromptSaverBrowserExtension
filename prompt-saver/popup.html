@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prompt Saver</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>💾 Prompt Saver</h1>
+        </div>
+
+        <!-- Tab Navigation -->
+        <div class="tabs">
+            <button class="tab-btn active" data-tab="save-tab">Save Prompt</button>
+            <button class="tab-btn" data-tab="view-tab">My Prompts</button>
+        </div>
+
+        <!-- Save Tab -->
+        <div id="save-tab" class="tab-content active">
+            <div class="form-group">
+                <label for="prompt-title">Title</label>
+                <input type="text" id="prompt-title" placeholder="e.g., Code Review Template">
+            </div>
+
+            <div class="form-group">
+                <label for="prompt-text">Prompt</label>
+                <textarea id="prompt-text" placeholder="Enter your prompt here..." rows="8"></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="prompt-category">Category (optional)</label>
+                <input type="text" id="prompt-category" placeholder="e.g., Programming, Writing">
+            </div>
+
+            <button id="save-btn" class="btn btn-primary">Save Prompt</button>
+            <div id="save-message" class="message"></div>
+        </div>
+
+        <!-- View Tab -->
+        <div id="view-tab" class="tab-content">
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search prompts...">
+            </div>
+
+            <div id="prompts-list" class="prompts-list"></div>
+            <div id="no-prompts" class="empty-state">
+                <p>No prompts saved yet. Create one to get started!</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+</html>
